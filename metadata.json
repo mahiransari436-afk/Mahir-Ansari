@@ -1,0 +1,8 @@
+{
+  "name": "Quran ul Majeed ",
+  "description": "Complete Islamic companion featuring the Holy Quran with Arabic, Urdu, English and Hindi translations, audio recitation, Qibla compass, daily prayer times, Hijri calendar, digital Tasbeeh, 99 Names of Allah, Duas, Hadith, and Zakat calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Al Quran Majeed</string>
+    <string name="app_subtitle">Complete Islamic Companion</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_quran">Quran</string>
+    <string name="nav_prayer">Prayer</string>
+    <string name="nav_qibla">Qibla</string>
+    <string name="nav_more">More</string>
+
+    <!-- Common -->
+    <string name="action_back">Back</string>
+    <string name="action_search">Search</string>
+    <string name="action_close">Close</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_share">Share</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_retry">Retry</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+
+    <!-- Prayers -->
+    <string name="prayer_fajr">Fajr</string>
+    <string name="prayer_sunrise">Sunrise</string>
+    <string name="prayer_dhuhr">Dhuhr</string>
+    <string name="prayer_asr">Asr</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isha">Isha</string>
+    <string name="prayer_sehri">Sehri Ends</string>
+    <string name="prayer_iftar">Iftar</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_prayer_name">Prayer Time Reminders</string>
+    <string name="notif_channel_prayer_desc">Daily notifications for Fajr, Dhuhr, Asr, Maghrib, and Isha prayers</string>
+    <string name="notif_channel_daily_name">Daily Islamic Reminders</string>
+    <string name="notif_channel_daily_desc">Gentle daily reminders for Quran reading, Adhkar, and Friday Surah Al-Kahf</string>
+</resources>
